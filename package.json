@@ -9,7 +9,7 @@
         "zhlint:fix": "node_modules/.bin/zhlint '{,*/,*/*/}*.md' --fix"
     },
     "dependencies": {
-        "@lint-md/cli": "^2.4.0",
+        "@lint-md/cli": "^3.0.0",
         "docsify-cli": "^5.0.0",
         "zhlint": "^0.8.2"
     },
